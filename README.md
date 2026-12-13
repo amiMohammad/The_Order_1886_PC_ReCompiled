@@ -1,204 +1,159 @@
-# The Order: 1886 para Windows — TOport
+# The Order: 1886 for Windows — TOport
 
 [![Downloads](https://img.shields.io/github/downloads/IgorAugustoHH/The-Order-1886-PC-Port/total?label=downloads&color=c9a227)](https://github.com/IgorAugustoHH/The-Order-1886-PC-Port/releases) [![Listed on PlayPorted](https://playported.com/badge.svg)](https://playported.com/ports/486-the-order-1886/)
 
-**O primeiro port de The Order: 1886 para PC, e o que trouxe a maioria das correções de bugs até
-agora, hoje amplamente usadas por outros projetos. Roda nativo no Windows 10/11: câmera cinematográfica
-original do PS4, NVIDIA DLSS, até 4K a 120 FPS, ultrawide 21:9, 23 idiomas e um launcher próprio.**
-
-*The first PC port of The Order: 1886, and the one behind most of the bug fixes so far, now widely
+**The first PC port of The Order: 1886, and the one behind most of the bug fixes so far, now widely
 used by other projects. It runs natively on Windows 10/11: the PS4's original cinematic camera,
 NVIDIA DLSS, up to 4K at 120 FPS, 21:9 ultrawide, 23 languages and its own launcher.*
 
-O jogo roda direto no processador do PC, sem emulação de CPU. Só o que muda entre PS4 e PC é traduzido:
-as funções do sistema da Sony e a GPU, cujos comandos e shaders viram Vulkan. Sem janela de emulador,
-sem scripts de configuração: você aponta a pasta do seu jogo e clica em JOGAR.
+The game runs directly on the PC's processor, without CPU emulation. The only differences between PS4 and PC are translated: the Sony system functions and the GPU, whose commands and shaders become Vulkan. No emulator window, no configuration scripts: you point to your game folder and click PLAY.
 
-**Versão atual: [v0.2.0](https://github.com/IgorAugustoHH/The-Order-1886-PC-Port/releases/tag/v0.2.0) (pré-lançamento): AMD, Intel, FSR 4 e o menu novo. Placa NVIDIA? A [v0.1.7](https://github.com/IgorAugustoHH/The-Order-1886-PC-Port/releases/tag/v0.1.7) segue a mais estável.** ·
-**[⬇ Baixar a versão mais recente](https://github.com/IgorAugustoHH/The-Order-1886-PC-Port/releases/latest)** ·
-**⭐ Gostou? Deixe uma estrela no topo da página, isso ajuda o projeto a ser encontrado.**
+**Current version: [v0.2.0](https://github.com/IgorAugustoHH/The-Order-1886-PC-Port/releases/tag/v0.2.0)  (pre-release): AMD, Intel, FSR 4 and the new menu. NVIDIA card? [v0.1.7](https://github.com/IgorAugustoHH/The-Order-1886-PC-Port/releases/tag/v0.1.7) remains the most stable.** ·
+**[⬇ Download the latest version](https://github.com/IgorAugustoHH/The-Order-1886-PC-Port/releases/latest)** ·
+**⭐ Liked it? Leave a star at the top of the page, this helps the project to be found.**
 
-## v0.2.0: atualização de Natal / Christmas update
+## v0.2.0: Christmas update
 [![TOport v0.2.0 no YouTube / TOport v0.2.0 on YouTube](https://img.youtube.com/vi/p8O36HFa1lY/maxresdefault.jpg)](https://www.youtube.com/watch?v=p8O36HFa1lY)
 
-*AMD e Intel jogáveis, AMD FSR 4 e um menu novo no estilo do Longshot, em AMD no Linux a 120 FPS. Clique
-para assistir no YouTube. / AMD and Intel playable, AMD FSR 4 and a new Longshot-style menu, on AMD under
-Linux at 120 FPS. Click to watch on YouTube.*
+*AMD and Intel playable, AMD FSR 4 and a new Longshot-style menu, on AMD under Linux at 120 FPS. Click to watch on YouTube.*
 
-## 🎄 300 estrelas: obrigado! / 300 stars: thank you!
-*Cada issue, log e vídeo de vocês virou correção. A v0.2.0 é o presente de fim de ano: AMD, Intel, Linux,
-FSR 4 e um menu novo. / Every issue, log and video you sent became a fix. v0.2.0 is the end-of-year gift:
-AMD, Intel, Linux, FSR 4 and a new menu.*
+## 🎄 300 stars: thank you!
+*Every issue, log, and video you sent became a fix. v0.2.0 is the end-of-year gift: AMD, Intel, Linux, FSR 4, and a new menu.*
 
-## Performance em AMD / Performance on AMD
+## Performance on AMD
 ![TOport a 120 FPS numa AMD Radeon / TOport at 120 FPS on an AMD Radeon](docs/screenshots/amd-linux/docas-guindastes.jpg)
 
-*Linux Mint 22.3, AMD Ryzen 7 7800X3D e AMD Radeon (Vulkan, Mesa RADV), limite de 120 FPS: contador no canto
-superior direito. / Linux Mint 22.3, AMD Ryzen 7 7800X3D and AMD Radeon (Vulkan, Mesa RADV), 120 FPS limit:
+*Linux Mint 22.3, AMD Ryzen 7 7800X3D and AMD Radeon (Vulkan, Mesa RADV), 120 FPS limit:
 counter in the top-right corner.*
 
 | | |
 |---|---|
-| ![No topo do Agamemnon / On top of the Agamemnon](docs/screenshots/amd-linux/dirigivel-topo.jpg) | ![Pôr do sol nas docas / Sunset at the docks](docs/screenshots/amd-linux/por-do-sol-docas.jpg) |
-| ![Ascensão do Agamemnon / Rise of the Agamemnon](docs/screenshots/amd-linux/agamemnon-cutscene.jpg) | ![Cutscene a 120 FPS / Cutscene at 120 FPS](docs/screenshots/amd-linux/cutscene-cavaleiros.jpg) |
+| ![No topo do Agamemnon / On top of the Agamemnon](docs/screenshots/amd-linux/dirigivel-topo.jpg) | ![Sunset at the docks](docs/screenshots/amd-linux/por-do-sol-docas.jpg) |
+| ![Ascensão do Agamemnon / Rise of the Agamemnon](docs/screenshots/amd-linux/agamemnon-cutscene.jpg) | ![Cutscene at 120 FPS](docs/screenshots/amd-linux/cutscene-cavaleiros.jpg) |
 
 
-> **Nenhum arquivo do jogo vem incluído.** É preciso o seu próprio dump de **The Order: 1886**
-> (CUSA00785), de uma cópia que você possui legalmente, **com a atualização 1.02 aplicada**
-> (versão do jogo **01.02**). O TOport confere a versão e recusa outras. A versão europeia
-> (CUSA00076) e as outras edições 01.02 são aceitas em modo **experimental**.
+> **No game files are included. You need your own dump of The Order: 1886 (CUSA00785), from a copy you legally
+> own, with update 1.02 applied (game version 01.02 ). TOport checks the version and rejects others. The European
+> version (CUSA00076) and other 01.02 editions are accepted in experimental mode.
 
-## Recursos
-- **Modo Original do PS4:** a câmera cinematográfica 2.40:1 com as faixas pretas nativas, exatamente
-  como no console, e a iluminação global estável. Também há opções em tela cheia 16:9.
-- **NVIDIA DLSS** no lugar da resolução temporal do próprio jogo: DLAA, Qualidade, Equilibrado,
-  Desempenho e Ultra Desempenho.
-- **Até 120 FPS:** limite de 30/60/90/120 no launcher, no menu ou com **F9** durante o jogo.
-- **Carregamento acelerado:** texturas e iluminação chegam muito mais rápido, sem perder nada da cena.
-- **Pré-carga de shaders:** ao abrir, o jogo já monta os shaders das últimas sessões.
-- **23 idiomas** do sistema do PS4, com português do Brasil por padrão.
-- **Menu dentro do jogo** com **Insert** (teclado): troque DLSS, resolução,
-  limite de quadros e idioma sem sair do jogo.
-- **Câmera livre nas cutscenes** (modo foto).
-- Controle de PlayStation, Xbox ou **teclado e mouse** no estilo shooter, que funcionam junto com o
-  controle (veja [Controles](#controles--controls)).
+## Resources
+- **PS4 Original Mode: the 2.40:1 cinematic camera with native black bars, just like on the console, and stable global illumination. There are also 16:9 fullscreen options.
+- **NVIDIA DLSS instead of the game's own temporal resolution: DLAA, Quality, Balanced, Performance, and Ultra Performance.
+- **Up to 120 FPS: limit of 30/60/90/120 in the launcher, in the menu, or with F9 during gameplay.
+- **Fast loading: textures and lighting arrive much faster, without losing any part of the scene.
+- **Shader preloading: upon opening, the game automatically loads shaders from previous sessions.
+- **The PS4 system supports 23 languages , with Brazilian Portuguese as the default.
+- **In-game menu with Insert (keyboard): change DLSS, resolution, frame rate, and language without exiting the game.
+- **Free camera in cutscenes (photo mode).
+- PlayStation or Xbox controller, or keyboard and mouse in shooter style, that work together with the controller (see [Controles](#controles--controls)).
 
-## Controles / Controls
-O teclado e o mouse imitam os botões do controle de PS4, então os ícones na tela são os do controle. /
+## Controls
 Keyboard and mouse act as PS4 pad buttons, so on-screen prompts show the pad icons.
 
-| Controle PS4 / PS4 pad | Teclado e mouse / Keyboard & mouse |
+| PS4 controller / PS4 pad | Keyboard & mouse |
 |---|---|
-| Analógico esquerdo (andar) / Left stick (move) | **W A S D** |
-| Analógico direito (câmera) / Right stick (camera) | **Mouse** ou / or **setas / arrow keys** |
-| L2 (mirar / aim) | **Botão direito / Right click** |
-| R2 (atirar / shoot) | **Botão esquerdo / Left click** |
-| L3 (correr / sprint) | **Shift esquerdo / Left Shift** |
-| ✕ | **Espaço / Space** ou / or **E** |
-| ◯ | **Ctrl esquerdo / Left Ctrl** ou / or **C** |
+| Left analog stick (walk) / Left stick (move) | **W A S D** |
+| Right analog stick (camera) | **Mouse** or **Arrow keys** |
+| L2 (aim) | **Right click** |
+| R2 (shoot) | **Left click** |
+| L3 (running / sprinting) | **Left Shift** |
+| ✕ | **Space** or **E** |
+| ◯ | **Left Ctrl** or **C** |
 | ▢ | **R** |
-| △ | **Q**, **1** ou / or **2** |
-| L1 | **4** ou / or **botão lateral de trás / mouse back button** |
-| R1 | **G** ou / or **botão lateral da frente / mouse forward button** |
-| R3 | **V** ou / or **botão do meio / middle click** |
+| △ | **Q**, **1** or **2** |
+| L1 | **4** or **mouse back button** |
+| R1 | **G** or **mouse forward button** |
+| R3 | **V** or **middle click** |
 | Direcional / D-pad ↑ ↓ ← → | **I K J L** |
-| Touchpad (esquerda / direita) / Touchpad (left / right) | **Tab** / **Backspace** |
-| Options (pausa / pause) | **Esc** ou / or **Enter** |
+| Touchpad (left / right) | **Tab** / **Backspace** |
+| Options (pause) | **Esc** or **Enter** |
 
-**Atalhos do TOport / TOport hotkeys:** **Insert** abre o menu do TOport (DLSS, resolução, limite de
-quadros e idioma) · **F9** alterna o limite de 30/60/90/120 FPS. / **Insert** opens the TOport menu
-(DLSS, resolution, frame limit and language) · **F9** cycles the 30/60/90/120 FPS limit.
+**TOport shortcuts / TOport hotkeys: Insert opens the TOport menu (DLSS, resolution, frame limit and language) · F9 toggles the 30/60/90/120 FPS limit.
 
-*Na câmera livre o mouse gira conforme a distância que você move, com um pequeno limiar para começar e
-inverter o giro; mirando, a resposta é direta. / Free-look turns by how far you move the mouse, with a small
-start/reverse threshold; while aiming, the response is direct.*
+*In free-look mode, the mouse rotates according to the distance you move it, with a small threshold to start and reverse the rotation; when aiming, the response is direct.*
 
-## Desempenho / Performance
-| PC | Configuração / Settings | Resultado / Result |
+## Performance
+| PC Config | Settings | Result |
 |---|---|---|
-| **RTX 5090 · Ryzen 9 9950X3D** | 4K, DLSS, limite 120 / 120 cap | **120 FPS**, GPU a ~35–50% / ~35–50% GPU load |
-| RTX 2060 6 GB · i5-10400F · 16 GB | 1080p, Original + DLSS Desempenho / Performance | até / up to ~80 FPS |
-| RTX 2060 6 GB · i5-10400F · 16 GB | 1080p, Original + DLSS Qualidade / Quality | ~40–45 FPS |
+| **RTX 5090 · Ryzen 9 9950X3D** | 4K, DLSS, 120/120 cap limit | **120 FPS**, GPU at ~35–50% / ~35–50% GPU load |
+| RTX 2060 6 GB · i5-10400F · 16 GB | 1080p, Original + DLSS Performance | up to ~80 FPS |
+| RTX 2060 6 GB · i5-10400F · 16 GB | 1080p, Original + DLSS Quality | ~40–45 FPS |
 
-*Quer ver o seu PC aqui? Mande uma gravação no Discord ou numa issue. / Want your PC here? Send a
-recording on Discord or in an issue.*
+*Want your PC featured here? Send a recording on Discord or in an issue.*
 
-## Falando de nós / Talking about us
-Criadores que mostraram o TOport. Obrigado por espalharem o projeto! / Creators who showed TOport.
-Thank you for spreading the word!
+## Talking about us
+Creators who showed TOport. Thank you for spreading the word!
 
-- **Bang4BuckPC Gamer:** o TOport em 4K com DLSS numa RTX 5090 e Ryzen 9 9950X3D; as capturas de
-  desempenho desta página vêm desse vídeo. [Assistir no YouTube](https://www.youtube.com/watch?v=hSzv7SaiaKk). / TOport at 4K with DLSS on an
-  RTX 5090 and Ryzen 9 9950X3D; the performance captures on this page come from this video.
-  [Watch on YouTube](https://www.youtube.com/watch?v=hSzv7SaiaKk).
+- **Bang4BuckPC Gamer:** TOport at 4K with DLSS on an RTX 5090 and Ryzen 9 9950X3D; the performance captures on this page come from this video. [Assistir no YouTube](https://www.youtube.com/watch?v=hSzv7SaiaKk).
 
-*Fez um vídeo ou uma análise do TOport? Avise no Discord ou numa issue que a gente coloca aqui. /
-Made a video or review of TOport? Tell us on Discord or in an issue and we'll add it here.*
+*Did you make a video or review of TOport? Let us know on Discord or in an issue and we'll add it here.*
 
-## Requisitos
-- **The Order: 1886 (CUSA00785) atualizado para a versão 01.02**: o dump do jogo base com o
-  patch 1.02 já mesclado. As correções do executável só funcionam nessa versão. Outras edições
-  01.02 (CUSA00076 europeia, CUSA00035, CUSA00070, CUSA00100, CUSA00670): experimental.
-- Windows 10 ou 11, 64 bits.
-- GPU com Vulkan 1.3 e 6 GB de VRAM. DLSS exige NVIDIA RTX.
-- **NVIDIA GTX 16 ou mais nova** (GTX 1650/1660, RTX). A série **GTX 10 (1050/1060/1070/1080) ainda
+## Requirements
+- **The Order: 1886 (CUSA00785) updated to version 01.02** : the base game dump with patch 1.02 already merged. The executable fixes only work in this version. Other 01.02 editions (European CUSA00076, CUSA00035, CUSA00070, CUSA00100, CUSA00670): experimental.
+- Windows 10 or 11, 64-bit.
+- GPU with Vulkan 1.3 and 6 GB of VRAM. DLSS requires NVIDIA RTX.
+- **NVIDIA GTX 16 or newer** (GTX 1650/1660, RTX). A série **GTX 10 (1050/1060/1070/1080) ainda
   não é suportada**: a cena aparece como silhuetas pretas ([#28](https://github.com/IgorAugustoHH/The-Order-1886-PC-Port/issues/28)).
-  / **NVIDIA GTX 16 or newer** (GTX 1650/1660, RTX). **GTX 10 cards (1050/1060/1070/1080) are not
-  supported yet**: the scene renders as black silhouettes (#28).
-- 16 GB de RAM e CPU de 6 núcleos.
-- **Arquivo de paginação do Windows num SSD/NVMe.** Num HD mecânico o jogo engasga quando a RAM aperta.
+  / **NVIDIA GTX 16 or newer** (GTX 1650/1660, RTX). The GTX 10 series ( 1050/1060/1070/1080) is not yet supported : the scene appears as black silhouettes (#28).
+- 16 GB of RAM and a 6-core CPU.
+- **Windows paging file on an SSD/NVMe.** On a mechanical HDD, the game stutters when RAM usage is low.
 
-## Como jogar
-1. Baixe `TOport-Windows.zip` em **[Releases](https://github.com/IgorAugustoHH/The-Order-1886-PC-Port/releases/latest)**.
-2. Extraia em qualquer pasta (de preferência num SSD).
-3. Abra **`TOport.exe`**.
-4. Em **Jogo e idioma**, escolha a pasta do seu dump **01.02** (a que tem `eboot.bin`). O launcher
-   mostra "✓ CUSA00785 · versão 01.02" quando estiver certo.
-5. Clique em **JOGAR**.
+## How to play
+1. Download `TOport-Windows.zip` from **[Releases](https://github.com/IgorAugustoHH/The-Order-1886-PC-Port/releases/latest)**.
+2. Extract to any folder (preferably on an SSD).
+3. Open **`TOport.exe`**.
+4. In **Game and Language**, select the folder containing your **01.02** dump (the one with `eboot.bin`). The launcher will display "✓ CUSA00785 · version 01.02" when it's correct.
+5. Click on **PLAY**.
 
-Nada mais para instalar. A primeira vez prepara o jogo e compila os shaders enquanto você joga;
-da segunda em diante tudo fica mais suave.
+Nothing else to install. The first time it prepares the game and compiles the shaders while you play; from the second time onwards everything runs much smoother.
 
-## Problemas conhecidos
-- Algumas áreas ainda têm piscadas de iluminação.
-- Pontos pretos no rosto de alguns personagens (corrigidos nos já mapeados).
-- Uma cutscene com sincronia a revisar.
-- Saída em 1440p/4K e ultrawide 21:9 ainda são experimentais (há um artefato conhecido no menu acima de 1080p).
+## Known problems
+- Some areas still have flickering lights.
+- Black dots on the faces of some characters (corrected in those already mapped).
+- A cutscene with synchronization issues that needs reviewing.
+- Output in 1440p/4K and ultrawide 21:9 are still experimental (there is a known artifact in the menu above 1080p).
 
-Todos os capítulos estão sendo testados agora; cada versão nova traz mais correções.
+All chapters are currently being tested; each new version includes more fixes.
 
-## Problemas e feedback
-Abra uma [issue](https://github.com/IgorAugustoHH/The-Order-1886-PC-Port/issues) com:
-- o arquivo **`last_run.log`** da pasta do TOport;
-- sua placa de vídeo, driver e quanto de RAM você tem;
-- onde aconteceu (capítulo e cena) e, se der, um print.
+## Problems and feedback
+Open an [issue](https://github.com/IgorAugustoHH/The-Order-1886-PC-Port/issues) with:
+- the file **`last_run.log`** in the TOport folder;
+- Your video card, driver, and how much RAM you have;
+- Where it happened (chapter and scene) and, if possible, a screenshot.
 
 **Não peça nem compartilhe arquivos do jogo nas issues.**
 
-## Compilar (Windows)
-1. MSYS2 com o ambiente CLANG64 e os pacotes listados em `packaging/windows/README.md`.
-2. `bash build.sh` (com `MSYS2_ROOT` apontando para o MSYS2, se não estiver em `C:\msys64`).
-3. `bash packaging/windows/package_toport.sh` gera `dist/TOport/` e `dist/TOport-Windows.zip`.
-   Para desenvolvimento: `BB_GAME_DIR=<pasta do CUSA00785> python run.py`.
+## Compile (Windows)
+1. MSYS2 with the CLANG64 environment and the packages listed in `packaging/windows/README.md`.
+2. `bash build.sh` (with `MSYS2_ROOT` pointing to MSYS2, if it is not in `C:\msys64`).
+3. `bash packaging/windows/package_toport.sh` generates `dist/TOport/` and `dist/TOport-Windows.zip`.
+   For development: `BB_GAME_DIR=<pasta do CUSA00785> python run.py`.
 
-## Aviso legal
-- Projeto de fã, sem fins lucrativos, **sem qualquer ligação, aprovação ou patrocínio** da Sony
-  Interactive Entertainment, da Ready at Dawn Studios ou da NVIDIA.
-- "PlayStation", "PS4" e os respectivos logotipos são marcas registradas da Sony Interactive
-  Entertainment Inc. "The Order: 1886" é marca da Sony Interactive Entertainment LLC. Todas as
-  outras marcas pertencem aos seus donos.
-- **Nenhum arquivo do jogo é distribuído**: nem executável, nem dados, nem shaders, nem artes
-  extraídas do disco. As imagens do launcher e deste README são capturas do TOport rodando, algumas
-  tiradas de vídeos de criadores, com crédito em *Falando de nós*.
-  O cache de shaders é gerado na máquina de cada jogador.
-- Este repositório não contém nem ensina a contornar proteções de cópia.
-- O software é fornecido "como está", sem garantias. Use por sua conta e risco.
+## Legal notice
+- This is a non-profit fan project, **with no connection to, approval from, or sponsorship** from Sony Interactive Entertainment, Ready at Dawn Studios, or NVIDIA.
+- "PlayStation," "PS4," and their respective logos are trademarks of Sony Interactive Entertainment Inc. "The Order: 1886" is a trademark of Sony Interactive Entertainment LLC. All other trademarks are the property of their respective owners.
+- **No game files are distributed** : neither executable, nor data, nor shaders, nor artwork extracted from the disc. The images in the launcher and this README are screenshots of TOport running, some taken from creator videos, credited to Falando de nós . The shader cache is generated on each player's machine.
+- This repository neither contains nor teaches how to bypass copy protection.
+- The software is provided "as is," without warranties. Use at your own risk.
 
-## Licença
-GPL-2.0-or-later, herdada do BBPort e do shadPS4. Bibliotecas de terceiros: ver
-[`README.bbport.md`](README.bbport.md). O DLSS segue a licença da NVIDIA incluída no pacote
-(`licenses/NVIDIA-DLSS-LICENSE.txt`).
+## License
+GPL-2.0-or-later, inherited from BBPort and shadPS4. Third-party libraries: see
+[`README.bbport.md`](README.bbport.md). DLSS follows the NVIDIA license included in the package (`licenses/NVIDIA-DLSS-LICENSE.txt`).
 
 ---
 
-## Agradecimentos
+## Acknowledgments
 O TOport só existe porque outras pessoas abriram o caminho e publicaram o seu trabalho. Obrigado a:
 
-- **[BBPort / Bloodborne for Windows](https://github.com/Supermedo/bloodborne_pc)**, de
-  **deadinside28** (Linux) e **Supermedo** (Windows): a base inteira deste port, do carregador nativo
-  ao launcher e ao menu do jogo.
-- **[shadPS4](https://github.com/shadps4-emu/shadPS4)** e toda a sua equipe: o núcleo de vídeo Vulkan
-  e o recompilador de shaders. As anotações sobre The Order no
-  [PR #4798](https://github.com/shadps4-emu/shadPS4/pull/4798) ajudaram na investigação das sombras.
-- **illusion0001**, pelos [patches de The Order](https://github.com/illusion0001/PS4-PS5-Game-Patch)
-  que mostraram onde ficam a resolução e a proporção da câmera do jogo.
-- **[mfrafael](https://github.com/mfrafael)**, pela saída experimental em 1440p/4K com DLSS e FSR 3.1.
-- **[JulioCacko](https://github.com/JulioCacko/The-Order-1886_pc)**, pelo limite de índices nos draws
-  indiretos que evita a imagem congelar.
-- **Ready at Dawn**, por criar The Order: 1886 e pela palestra do SIGGRAPH 2015 sobre o renderizador,
-  que guiou a integração do DLSS.
-- **NVIDIA**, pelo DLSS.
-- Projetos consultados, com ideias testadas aqui:
-  [ShadowOfTheColossus-PC](https://github.com/AjncSystem/ShadowOfTheColossus-PC) (**AjncSystem**), os
-  ports de **HayatoG** e o [bbhost](https://github.com/droogie/bbhost) (**droogie**).
-- O **auxiliador (Codex)**, pelas correções de rosto, partículas, mira e pelo menu em português.
+- **[BBPort / Bloodborne for Windows](https://github.com/Supermedo/bloodborne_pc)**, by
+  **deadinside28** (Linux) and **Supermedo** (Windows): the entire base of this port, from the native loader to the launcher and the game menu.
+- **[shadPS4](https://github.com/shadps4-emu/shadPS4)** and its entire team: the Vulkan video core and the shader recompiler. The notes on The Order in [PR #4798](https://github.com/shadps4-emu/shadPS4/pull/4798) helped in the investigation of the shadows.
+- **illusion0001**, because of the [patches for The Order](https://github.com/illusion0001/PS4-PS5-Game-Patch)
+  that showed where the resolution and aspect ratio of the game's camera are located.
+- **[mfrafael](https://github.com/mfrafael)**, based on the experimental output at 1440p/4K with DLSS and FSR 3.1.
+- **[JulioCacko](https://github.com/JulioCacko/The-Order-1886_pc)**, due to the limit on indexes in indirect draws that prevents the image from freezing.
+- **Ready at Dawn**, for creating The Order: 1886 and for the SIGGRAPH 2015 talk on the renderer, which guided the integration of DLSS.
+- **NVIDIA**, via DLSS.
+- Projects consulted, with ideas tested here:
+  [ShadowOfTheColossus-PC](https://github.com/AjncSystem/ShadowOfTheColossus-PC) (**AjncSystem**), the **HayatoG** ports, and [bbhost](https://github.com/droogie/bbhost) (**droogie**).
+- The **assistant (Codex)**, for face corrections, particles, aiming and for the menu in Portuguese.
